@@ -38,6 +38,9 @@ public class Main {
                     //ya no lo haremos asi, pq es inseguro
                     // personaje_jugador.vida = Integer.parseInt(scanner.nextLine());
                     personaje_jugador.setearVida(Integer.parseInt(scanner.nextLine()));
+
+                    System.out.println("Indique la edad del personaje: ");
+                    personaje_jugador.ingresarEdad(Integer.parseInt(scanner.nextLine()));
                     
                     break;
                 case "2":
@@ -46,6 +49,7 @@ public class Main {
                     System.out.println("Nombre: " + personaje_jugador.nombre);
                     System.out.println("Apellido: " + personaje_jugador.apellido);
                     System.out.println("Vida: " + personaje_jugador.verVida());
+                    System.out.println("Edad: " + personaje_jugador.verEdad());
                     break;
                 case "3":
                     System.out.println("Gracias por jugar");

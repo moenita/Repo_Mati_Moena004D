@@ -5,6 +5,22 @@ public class Personaje {
     private int vida;
     //En este caso si se declara
     boolean esta_vivo = true;
+    private int edad;
+
+    //pendiente la validacion de nombres*
+
+    public void ingresarEdad(int vida){
+        if (edad < 0){
+            System.out.println("La edad ingresada es menor que 0, se te ha asignado la eda default.");
+            this.edad = 18;
+        }
+        else{
+            this.edad = vida;
+        }
+    }
+    public int verEdad(){
+        return this.edad;
+    }
 
     public void setearVida(int vida){
         if (vida < 0){
