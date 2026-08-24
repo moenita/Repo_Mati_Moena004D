@@ -1,13 +1,35 @@
 public class Personaje {
     //Se declara la variable, más no se inicializa
-    String nombre;
+    private String nombre;
     String apellido;
     private int vida;
     //En este caso si se declara
     boolean esta_vivo = true;
     private int edad;
 
-    //pendiente la validacion de nombres*
+    public void setNombre(String nombre){
+        nombre.toUpperCase();
+
+        switch (nombre) {
+            case "WEON":
+                this.nombre = "****";
+                break;
+            
+            case "TONTO":
+                this.nombre = "*****";
+
+            case "NIGGA":
+                this.nombre = "*****";    
+            default:
+                this.nombre = nombre;
+                break;
+        }
+        this.nombre = nombre;
+    }
+
+    public String mostrarNombre(){
+        return this.nombre;
+    }
 
     public void ingresarEdad(int vida){
         if (edad < 0){
