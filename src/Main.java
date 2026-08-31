@@ -7,7 +7,7 @@ public class Main {
 
     static void mostrarMenu(){
         
-        int clase_elegida;
+        int clase_elegida = 0;
         String opcion_elegida;
         Scanner scanner = new Scanner(System.in);
 
@@ -40,8 +40,6 @@ public class Main {
                 
                     System.out.println("Seleccion de tipo de personaje");
                     clase_elegida = (Integer.parseInt(scanner.nextLine()));
-
-                    
                     break;
                 
                 case "2":
@@ -72,6 +70,8 @@ public class Main {
                     System.out.println("Gracias por jugar");
                     iniciar_menu = false;
                     break;
+                case "5":
+                    testeandoCositas();
                 default:
                     System.out.println("Porfavor ingrese una de las opciones permitidas");
                     break;
@@ -80,5 +80,20 @@ public class Main {
         }
     }
 
+    static void testeandoCositas(){
+        System.out.println("Este es el hacker");
+        Personaje hacker = new Hacker();
+        hacker.trabajar();
+
+        
+
+        System.out.println("Este es el GameDev");
+        Personaje gameDev = new GameDev();
+        gameDev.trabajar();
+
+        System.out.println("Este es el Programador");
+        Personaje programador = new Programador();
+        programador.trabajar();
+    }
 
 }

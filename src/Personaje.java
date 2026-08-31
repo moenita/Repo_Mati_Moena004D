@@ -56,4 +56,9 @@ public class Personaje {
     public int verVida(){
         return this.vida;
     }
+
+    public void trabajar(){
+        System.out.println("Chambeando en...");
+    }
+
 }
