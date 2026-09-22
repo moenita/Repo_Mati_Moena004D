@@ -9,26 +9,31 @@ public abstract class Producto {
         this.stock = stock;
     }
 
-    public String getNombre() {
-        return nombre;
+    String getNombre(){
+        return this.nombre;
     }
 
-    public int getPrecioBase() {
-        return precioBase;
+    int getPrecioBase(){
+        return this.precioBase;
     }
 
-    public int getStock() {
-        return stock;
+    int getStock(){
+        return this.stock;
     }
 
-    public void setStock(int stock) {
-        this.stock = stock;
+    public void setStock(int stock){
+        if (stock < 0) {
+            System.out.println("No puedes poner un stock negativo");
+        }
+        else {
+            System.out.println("Stock actualizado con exito!");
+            this.stock = stock;
+        }
     }
 
-    public abstract calcularPrecioFinal();
+    public abstract int calcularPrecioFinal();
 
-    public String mostrarInfo(){
-        return "Juego: " + this.nombre + " El precio es: " + this.precioBase + " El stock disponible es: " + this.stock;
+    String mostrarInfo(){
+        return this.getNombre() + " $" + this.getPrecioBase() + "Stock: " + this.stock;
     }
 }
-

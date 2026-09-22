@@ -8,22 +8,21 @@ public class ProductoDigital extends Producto{
         this.plataforma = plataforma;
     }
 
-    public int getDescuento(){
+    int getDescuento(){
         return this.descuento;
     }
 
-    public String getPlataforma(){
+    String getPlataforma(){
         return this.plataforma;
     }
 
     @Override
     public int calcularPrecioFinal() {
-        return getPrecioBase() - (getPrecioBase() * this.descuento) / 100 ;
+        return (getPrecioBase() * getDescuento()) / getDescuento();
     }
 
     @Override
-    public String mostrarInfo() {
-        return super.mostrarInfo() + " . El descuento es " + this.descuento + " . Plataforma: " + this.plataforma;
+    String mostrarInfo() {
+        return super.mostrarInfo() + " Plataforma: " + getPlataforma() + " Descuento: " + getDescuento();
     }
-
 }
